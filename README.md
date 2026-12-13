@@ -4,9 +4,9 @@ Temporizador web sencillo para jugar con tres minutos iniciales. Al pulsar **Jug
 
 ## Uso
 
-- **Iniciar / Pausar**: controla la cuenta atrás.
-- **Jugada completada +10 s**: añade diez segundos, tanto durante la cuenta como en pausa.
-- **Reiniciar**: vuelve a 03:00.
+- **Iniciar / Pausar** (o `Espacio`): controla la cuenta atrás.
+- **Jugada completada +10 s** (o `Enter` / `N`): añade diez segundos, tanto durante la cuenta como en pausa.
+- **Reset** (o `R`): vuelve a 03:00.
 - Guarda el estado en `localStorage`, así que una recarga del navegador conserva la cuenta atrás.
 
 ## Servidor de la Raspberry Pi
